@@ -1,20 +1,20 @@
 {
-  "name": "dbt_coverage",
-  "package": "dbt-coverage",
-  "version": "1.0.0",
-  "title": "مكتبة dbt_coverage — مكتبة dbt_coverage للغة APL للغة APL",
-  "description": "مكتبة dbt_coverage للغة APL. كلمات عربية للغة APL تلف حزمة dbt_coverage.",
-  "entry": "dbt_coverage_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dbt-coverage"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dbt_coverage"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dbt_coverage"
+ "name": "dbt_coverage",
+ "package": "dbt-coverage",
+ "version": "1.0.0",
+ "title": "مكتبة dbt_coverage للغة APL",
+ "description": "مكتبة dbt_coverage للغة APL. كلمات عربية للغة APL تلف حزمة dbt_coverage.",
+ "entry": "dbt_coverage_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dbt-coverage"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dbt_coverage"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dbt_coverage"
 }
