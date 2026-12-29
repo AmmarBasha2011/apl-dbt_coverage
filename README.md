@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dbt_coverage للغة APL
 
 مكتبة dbt_coverage للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dbt_coverage`.
